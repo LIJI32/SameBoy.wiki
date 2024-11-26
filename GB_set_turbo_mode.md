@@ -6,7 +6,13 @@ In `gb.h`
 
 ## Description
 
-TBD
+This function controls turbo mode in an emulator instance. Turbo mode has 3 different configurations:
+
+| on      | no_frame_skip | Description |
+|---------|---------------|-------------|
+| `false` | Ignored       | The instance runs normally, [[GB_run]] maintains the correct frame rate. |
+| `true`  | `false`       | The instance runs as fast as possible, the [[vblank callback\|GB_set_vblank_callback]] is limited to 60 times per second. |
+| `true`  | `true`        | The instance runs as fast as possible, the [[vblank callback\|GB_set_vblank_callback]] is called normally. |
 
 ## Thread Safety
 
