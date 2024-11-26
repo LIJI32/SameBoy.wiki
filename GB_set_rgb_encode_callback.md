@@ -34,6 +34,9 @@ If `callback` is not NULL, `GB_set_rgb_encode_callback` is thread-safe and can b
 
 ## See Also
 
+* [[GB_set_color_correction_mode]]
+* [[GB_set_light_temperature]]
+* [[GB_set_palette and GB_get_palette]]
 * [[GB_set_pixels_output]]
 * [[GB_set_rgb_encode_callback]]
 * [[GB_get_screen_width and GB_get_screen_height]]
