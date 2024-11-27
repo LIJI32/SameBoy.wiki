@@ -20,6 +20,7 @@ This value is only used when emulating monochrome models.
 
 ## See Also
 
+* [[GB_palette_t]]
 * [[Built In DMG Palettes]]
 * [[GB_set_rgb_encode_callback]]
 * [[GB_set_color_correction_mode]]
