@@ -1,10 +1,10 @@
 ## Definition
 
 <pre>
-extern const <a href="GB_palette_t.md">GB_palette_t</a> GB_PALETTE_GREY;
-extern const <a href="GB_palette_t.md">GB_palette_t</a> GB_PALETTE_DMG;
-extern const <a href="GB_palette_t.md">GB_palette_t</a> GB_PALETTE_MGB;
-extern const <a href="GB_palette_t.md">GB_palette_t</a> GB_PALETTE_GBL;
+extern const <a href="GB_palette_t">GB_palette_t</a> GB_PALETTE_GREY;
+extern const <a href="GB_palette_t">GB_palette_t</a> GB_PALETTE_DMG;
+extern const <a href="GB_palette_t">GB_palette_t</a> GB_PALETTE_MGB;
+extern const <a href="GB_palette_t">GB_palette_t</a> GB_PALETTE_GBL;
 </pre>
 
 In `display.h`
