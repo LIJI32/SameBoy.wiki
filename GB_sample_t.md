@@ -12,4 +12,9 @@ In `apu.h`
 
 ## Description
 
-TBD
+A struct representing a single stereo sample, in signed 16-bit format.
+
+## See Also
+
+* [[GB_apu_set_sample_callback]]
+* [[GB_set_sample_rate]]
