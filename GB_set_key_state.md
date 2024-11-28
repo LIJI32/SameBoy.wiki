@@ -6,7 +6,7 @@ In `joypad.h`
 
 ## Description
 
-Sets the state for button `index` to value `pressed` (`true` means down, `false` means released).
+Sets the state for player 1's button `index` to value `pressed` (`true` means down, `false` means released).
 
 ## Thread Safety
 
