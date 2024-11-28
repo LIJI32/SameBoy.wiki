@@ -18,4 +18,9 @@ In `joypad.h`
 
 ## Description
 
-TBD
+An enum representing each of the 8 buttons of a Game Boy, for use with functions such as [[GB_set_key_state]].
+
+## See Also
+
+* [[GB_set_key_state]]
+* [[GB_set_key_state_for_player]]
