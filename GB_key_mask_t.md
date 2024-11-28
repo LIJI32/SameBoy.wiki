@@ -19,4 +19,9 @@ In `joypad.h`
 
 ## Description
 
-TBD
+An enum representing each of the 8 buttons of a Game Boy as a mask value. Multiple values can be combine with `|` and used with functions such as [[GB_set_key_mask]].
+
+## See Also
+
+* [[GB_set_key_mask]]
+* [[GB_set_key_mask_for_player]]
