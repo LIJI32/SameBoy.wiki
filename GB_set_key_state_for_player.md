@@ -6,8 +6,14 @@ In `joypad.h`
 
 ## Description
 
-TBD
+Sets the state for `player`'s button `index` to value `pressed` (`true` means down, `false` means released).
 
 ## Thread Safety
 
 `GB_set_key_state_for_player` is thread-safe and can be called from any thread and context.
+
+## See Also
+
+* [[GB_key_t]]
+* [[GB_set_key_state]]
+* [[GB_set_key_mask_for_player]]
