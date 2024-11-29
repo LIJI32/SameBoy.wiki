@@ -6,7 +6,7 @@ In `save_state.h`
 
 ## Description
 
-Returns the save state size required by the emulator instance's current [[model|GB_model_t] and loaded ROM.
+Returns the save state size required by the emulator instance's current [[model|GB_model_t]] and loaded ROM.
 
 ## Thread Safety
 
