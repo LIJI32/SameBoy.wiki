@@ -6,7 +6,7 @@ In `save_state.h`
 
 ## Description
 
-Retrieves the [[model|GB_model_t]] used by a a save state file stored in `buffer` with size `length`. Populates `model` and returns 0 on success. Returns a positive `EIO` if the buffer is not large enough, and -1 on other failures.
+Retrieves the [[model|GB_model_t]] used by a a save state file stored in `buffer` with size `length`. Populates `model` and returns 0 on success. Returns `EIO` if the buffer is not large enough, and -1 on other failures.
 
 ## Thread Safety
 
