@@ -10,7 +10,7 @@ Controls overclocking and underclocking of the emulator instance by multiplying 
 
 ## Thread Safety
 
-`GB_set_clock_multiplier` must not be called if the instance is being run in another thread, but may be called from the current one (via a callback).
+`GB_set_clock_multiplier` is thread-safe and can be called from any thread and context.
 
 ## See Also
 
