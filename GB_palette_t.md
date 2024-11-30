@@ -17,4 +17,4 @@ A structure describing a color palette, used for rendering the screen of a monoc
 ## See Also
 
 * [[GB_set_palette and GB_get_palette]]
-* [[Built In DMG Palettes]]
+* [[Built-In DMG Palettes]]
