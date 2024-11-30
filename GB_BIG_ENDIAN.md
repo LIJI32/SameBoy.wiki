@@ -1,6 +1,6 @@
 ## Definition
 
-<tt>#define GB_BIG_ENDIAN</code>
+<tt>#define GB_BIG_ENDIAN</tt>
 
 In `gb.h`
 

@@ -1,6 +1,6 @@
 ## Definition
 
-<tt>#define GB_ENUM(type, ...)</code>
+<tt>#define GB_ENUM(type, ...)</tt>
 
 In `save_state.h`
 

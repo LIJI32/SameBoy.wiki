@@ -1,6 +1,6 @@
 ## Definition
 
-<tt>void GB_debugger_execute_command([[GB_gameboy_t]] *gb, char *input);</code>
+<tt>void GB_debugger_execute_command([[GB_gameboy_t]] *gb, char *input);</tt>
 
 In `debugger.h`
 
