@@ -11,11 +11,11 @@ In `display.h`
 
 ## Description
 
-Four built-in presets palettes to be used with [[GB_set_palette|GB_set_palette and GB_get_palette]]:
- * `GB_PALETTE_GREY`: A palette with four evenly-spaced shades of grey.
- * `GB_PALETTE_DMG`: A green palette mimicking the look of the original Game Boy (DMG)
- * `GB_PALETTE_MGB`: An olive palette mimicking the look of the Game Boy Pocket (MGB)
- * `GB_PALETTE_GBL`: A teal palette mimicking the look of the Game Boy Light (GBL/MGL)
+Four built-in preset palettes to be used with [[GB_set_palette|GB_set_palette and GB_get_palette]]:
+* `GB_PALETTE_GREY`: A palette with four evenly-spaced shades of grey.
+* `GB_PALETTE_DMG`: A green palette mimicking the look of the original Game Boy (DMG)
+* `GB_PALETTE_MGB`: An olive palette mimicking the look of the Game Boy Pocket (MGB)
+* `GB_PALETTE_GBL`: A teal palette mimicking the look of the Game Boy Light (GBL/MGL)
 
 
 ## See Also

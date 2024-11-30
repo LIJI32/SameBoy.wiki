@@ -6,7 +6,7 @@ In `memory.h`
 
 ## Description
 
-Performs a memory read on a 16-bit address on the emulator instance and returns the 8-bit read value, while avoiding side-effects that would occur of the CPU was to perform the same read.
+Performs a memory read on a 16-bit address in the emulator instance and returns the 8-bit read value, while avoiding side effects that would occur if the CPU were to perform the same read.
 
 ## Thread Safety
 
@@ -14,7 +14,7 @@ Performs a memory read on a 16-bit address on the emulator instance and returns 
 
 ## Notes
 
-To read data outside of a currently mapped bank, or to read from a memory region that might not be currently readable (e.g. VRAM during mode 3), you can use [[GB_get_direct_access]].
+To read data outside of a currently mapped bank, or to read from a memory region that might not be currently readable (e.g., VRAM during mode 3), you can use [[GB_get_direct_access]].
 
 ## See Also
 

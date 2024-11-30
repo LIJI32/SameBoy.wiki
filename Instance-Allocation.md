@@ -31,7 +31,7 @@ GB_gameboy_t *gb = GB_init(GB_alloc(), model);
 /* GB_free(gb); */ // optional
 GB_dealloc(gb);
 ```
-`GB_alloc` will allocate a buffer with the right size for your instance, which can then be initialized with `GB_init`. `GB_delloc` will call `GB_free` if it wasn't already called, and free the allocated buffer. For convenience, `GB_init` always returns the first argument back.
+`GB_alloc` will allocate a buffer with the right size for your instance, which can then be initialized with `GB_init`. `GB_dealloc` will call `GB_free` if it wasn't already called and free the allocated buffer. For convenience, `GB_init` always returns the first argument back.
 
 3. Manually allocated:
 ```c
@@ -40,9 +40,9 @@ GB_gameboy_t *gb = GB_init(my_custom_malloc(GB_allocation_size()), model);
 GB_free(gb);
 my_custom_free(gb);
 ```
-Using `GB_allocation_size` you can obtain the required buffer size for an instance, which can then be used to allocate a buffer for it using any arbitrary allocation method.
+Using `GB_allocation_size`, you can obtain the required buffer size for an instance, which can then be used to allocate a buffer for it using any arbitrary allocation method.
 
-Additionally, `GB_is_inited` will return `true` if a [[GB_gameboy_t]] instance is initialized in a given buffer. If an instance is allocated in such before, it must be first freed with `GB_free` or `GB_dealloc` before being deallocated.
+Additionally, `GB_is_inited` will return `true` if a [[GB_gameboy_t]] instance is initialized in a given buffer. If an instance is allocated in such a way before, it must be first freed with `GB_free` or `GB_dealloc` before being deallocated.
 
 ## Thread Safety
 `GB_free` and `GB_dealloc` must not be called if the instance is being run in any thread, including the current one (via a callback).

@@ -20,4 +20,3 @@ Rewinding a frame will not re-render the popped frame or call the [[vblank callb
 
 * [[GB_set_rewind_length]]
 * [[GB_rewind_reset]]
-

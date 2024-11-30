@@ -6,7 +6,7 @@ In `memory.h`
 
 ## Description
 
-Performs an 8-bit memory write on a 16-bit address on the emulator instance, as if it was performed by the SM83 CPU
+Performs an 8-bit memory write on a 16-bit address on the emulator instance, as if it were performed by the SM83 CPU.
 
 ## Thread Safety
 
@@ -14,9 +14,9 @@ Performs an 8-bit memory write on a 16-bit address on the emulator instance, as 
 
 ## Notes
 
-The ROM is not writable, as the CPU is unable to perform a ROM write. Attempting to write to the ROM will perform an MBC register write, just like as if the write was performed by the CPU. To dynamically modify the ROM, use [[GB_get_direct_access]].
+The ROM is not writable, as the CPU is unable to perform a ROM write. Attempting to write to the ROM will perform an MBC register write, just as if the write was performed by the CPU. To dynamically modify the ROM, use [[GB_get_direct_access]].
 
-To write data outside of a currently mapped bank, or to write to a memory region that might not be currently writeable (e.g. VRAM during mode 3), you can use [[GB_get_direct_access]].
+To write data outside of a currently mapped bank, or to write to a memory region that might not be currently writable (e.g., VRAM during mode 3), you can use [[GB_get_direct_access]].
 
 ## See Also
 

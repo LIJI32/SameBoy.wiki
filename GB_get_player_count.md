@@ -6,7 +6,7 @@ In `sgb.h`
 
 ## Description
 
-Returns the current number of players in an emulated instance. When emulating a Super Game Boy, the emulated ROM can dynamically change the number of players to 1, 2 or 4.
+Returns the current number of players in an emulated instance. When emulating a Super Game Boy, the emulated ROM can dynamically change the number of players to 1, 2, or 4.
 
 ## Thread Safety
 

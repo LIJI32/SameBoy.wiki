@@ -11,15 +11,13 @@ typedef enum {
     GB_KEY_SELECT_MASK = 1 << <a href="GB_key_t.md">GB_KEY_SELECT</a>,
     GB_KEY_START_MASK = 1 << <a href="GB_key_t.md">GB_KEY_START</a>,
 } GB_key_mask_t;
-
-#define GB_MASK_FOR_PLAYER(mask, player) ((x) << (player * 8))
 </pre>
 
 In `joypad.h`
 
 ## Description
 
-An enum representing each of the 8 buttons of a Game Boy as a mask value. Multiple values can be combine with `|` and used with functions such as [[GB_set_key_mask]].
+An enum representing each of the 8 buttons of a Game Boy as a mask value. Multiple values can be combined with `|` and used with functions such as [[GB_set_key_mask]].
 
 ## See Also
 

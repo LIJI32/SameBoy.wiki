@@ -6,7 +6,7 @@ In `gb.h`
 
 ## Description
 
-This function will replace the emulator instance's [[model|GB_model_t]], then perform a [[reset|GB_reset]].
+This function will replace the emulator instance's [[model|GB_model_t]] and then perform a [[reset|GB_reset]].
 
 ## Thread Safety
 

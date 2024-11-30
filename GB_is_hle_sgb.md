@@ -6,7 +6,7 @@ In `gb.h`
 
 ## Description
 
-Returns `true` if the emulator instance emulates a variant of the Super Game Boy, and also emulates the SFC or SNES side via high-level-emulation.
+Returns `true` if the emulator instance emulates a variant of the Super Game Boy and also emulates the SFC or SNES side via high-level emulation.
 
 ## Thread Safety
 

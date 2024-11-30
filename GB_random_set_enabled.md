@@ -14,7 +14,7 @@ When an emulator instance is [[initialized|Instance Allocation]] or [[reset|GB_r
 
 ## Notes
 
-This setting is global, and will affect all emulator instances in the process.
+This setting is global and will affect all emulator instances in the process.
 
 ## See Also
 

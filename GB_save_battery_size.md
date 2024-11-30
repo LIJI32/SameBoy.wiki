@@ -6,7 +6,7 @@ In `gb.h`
 
 ## Description
 
-Returns the battery-backed save size required by the emulator instance's currently loaded ROM, which may be 0. For use with [[GB_save_battery_to_buffer]].
+Returns the battery-backed save size required by the emulator instance's currently loaded ROM, which may be 0. This function is used with [[GB_save_battery_to_buffer]].
 
 ## Thread Safety
 

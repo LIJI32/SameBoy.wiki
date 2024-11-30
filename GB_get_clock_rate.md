@@ -6,7 +6,7 @@ In `gb.h`
 
 ## Description
 
-Returns the current clock rate of the emulator instance, in Hertz. The value returned by this function is affected by the [[clock multiplier|GB_set_clock_multiplier]].
+Returns the current clock rate of the emulator instance in Hertz. The value returned by this function is affected by the [[clock multiplier|GB_set_clock_multiplier]].
 
 ## Thread Safety
 

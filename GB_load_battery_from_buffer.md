@@ -6,7 +6,7 @@ In `gb.h`
 
 ## Description
 
-Loads battery-backed information (e.g. battery-powered cartridge RAM or Real Time Clock information) from `buffer` with length `size` into the emulator instance. This function never fails, and will load partial information if the buffer isn't large enough.
+Loads battery-backed information (e.g., battery-powered cartridge RAM or Real-Time Clock information) from `buffer` with a length of `size` into the emulator instance. This function never fails and will load partial information if the buffer is not large enough.
 
 ## Thread Safety
 
@@ -14,7 +14,7 @@ Loads battery-backed information (e.g. battery-powered cartridge RAM or Real Tim
 
 ## Notes
 
-SameBoy battery saves are compatible with most other emulators and vice versa.
+SameBoy battery saves are compatible with most other emulators, and vice versa.
 
 ## See Also
 

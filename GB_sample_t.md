@@ -12,7 +12,7 @@ In `apu.h`
 
 ## Description
 
-A struct representing a single stereo sample, in signed 16-bit format.
+A struct representing a single stereo sample in signed 16-bit format.
 
 ## See Also
 

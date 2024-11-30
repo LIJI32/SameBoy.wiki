@@ -6,7 +6,7 @@ In `gb.h`
 
 ## Description
 
-Loads battery-backed information (e.g. battery-powered cartridge RAM or Real Time Clock information) from the file at `path` into the emulator instance. Return `0` on success and a positive value for `POSIX` failures`.
+Loads battery-backed information (e.g. battery-powered cartridge RAM or Real-Time Clock information) from the file at `path` into the emulator instance. Returns `0` on success and a positive value for POSIX failures.
 
 ## Thread Safety
 
@@ -14,7 +14,7 @@ Loads battery-backed information (e.g. battery-powered cartridge RAM or Real Tim
 
 ## Notes
 
-This function does not considered truncated files as failures. SameBoy battery saves are compatible with most other emulators and vice versa.
+This function does not consider truncated files as failures. SameBoy battery saves are compatible with most other emulators and vice versa.
 
 ## See Also
 

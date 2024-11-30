@@ -6,7 +6,7 @@ In `debugger.h`
 
 ## Description
 
-Returns `true` if the debugger has stopped (due to a [[break|GB_debugger_break]] or a stop condition), and hasn't been resumed by a command yet.
+Returns `true` if the debugger has stopped (due to a [[break|GB_debugger_break]] or a stop condition) and has not been resumed by a command yet.
 
 ## Thread Safety
 

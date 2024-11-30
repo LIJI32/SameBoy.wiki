@@ -6,7 +6,7 @@ In `save_state.h`
 
 ## Description
 
-Retrieves the [[model|GB_model_t]] used by a a save state file stored under `path`. Populates `model` and returns 0 on success. Returns a positive `errno` value on a POSIX failure, and -1 on other failures.
+Retrieves the [[model|GB_model_t]] used by a save state file stored under `path`. Populates `model` and returns 0 on success. Returns a positive `errno` value on a POSIX failure and -1 on other failures.
 
 ## Thread Safety
 

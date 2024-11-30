@@ -12,4 +12,4 @@ In `gb.h`
 
 ## Thread Safety
 
-`GB_set_user_data` and `GB_get_user_data` thread-safe and can be called from any thread and context.
+`GB_set_user_data` and `GB_get_user_data` are thread-safe and can be called from any thread and context.

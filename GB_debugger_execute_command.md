@@ -6,7 +6,7 @@ In `debugger.h`
 
 ## Description
 
-Executes a debugger command `input` in an emulator instance, and returns its (potentially formatted) output via the [[logging interface|GB_set_log_callback]].
+Executes a debugger command `input` in an emulator instance and returns its (potentially formatted) output via the [[logging interface|GB_set_log_callback]].
 
 The contents of `input` are destroyed upon returning from this function.
 
@@ -16,7 +16,7 @@ The contents of `input` are destroyed upon returning from this function.
 
 ## Notes
 
-Some flow-control commands, such as `continue` and `step`, are not supported by this function and may not behave as expected.
+Some flow control commands, such as `continue` and `step`, are not supported by this function and may not behave as expected.
 
 ## See Also
 

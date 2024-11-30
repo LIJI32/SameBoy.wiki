@@ -14,7 +14,7 @@ Saves a snapshot of the current emulation state of the emulator instance into `p
 
 ## Notes
 
-SameBoy follows the [BESS](https://github.com/LIJI32/SameBoy/blob/master/BESS.md) specification, and generates save states compatible with other BESS-compliant emulators.
+SameBoy follows the [BESS](https://github.com/LIJI32/SameBoy/blob/master/BESS.md) specification and generates save states compatible with other BESS-compliant emulators.
 
 ## See Also
 

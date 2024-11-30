@@ -6,7 +6,7 @@ In `save_state.h`
 
 ## Description
 
-Returns `true` if the file at `path` contains a SameBoy or [BESS](https://github.com/LIJI32/SameBoy/blob/master/BESS.md) save state. 
+Returns `true` if the file at `path` contains a SameBoy or [BESS](https://github.com/LIJI32/SameBoy/blob/master/BESS.md) save state.
 
 ## Thread Safety
 
