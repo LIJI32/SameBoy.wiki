@@ -13,4 +13,9 @@ In `gb.h`
 
 ## Description
 
-TBD
+A bitfield of string attributes denoting the style of a string delivered to the [[log callback|GB_set_log_callback]].
+
+## See Also
+
+* [[GB_set_log_callback]]
+* [[GB_attributed_log]]
