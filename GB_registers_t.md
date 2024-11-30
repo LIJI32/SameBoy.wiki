@@ -32,9 +32,9 @@ typedef union {
                  pc;
     };
     struct {
-        uint8_t f, a
-                c, b
-                e, d
+        uint8_t f, a,
+                c, b,
+                e, d,
                 l, h;
     };
 } GB_registers_t;
@@ -65,4 +65,8 @@ In `gb.h`
 
 ## Description
 
-TBD
+A structure that represents the internal state of the SM83 CPU in an emulator core.
+
+## See Also
+
+* [[GB_get_registers]]
