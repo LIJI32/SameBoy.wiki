@@ -61,7 +61,7 @@ These APIs are used to obtain the video output of an emulator instance and affec
 * [[GB_set_color_correction_mode]]
 * [[GB_set_light_temperature]]
 * [[GB_set_palette and GB_get_palette]]
-* [[Built-In DMG Palettes]]
+* [[Built‐In DMG Palettes]]
 * [[GB_convert_rgb15]]
 * [[GB_draw_tilemap]]
 * [[GB_draw_tileset]]
