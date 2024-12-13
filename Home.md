@@ -1,6 +1,6 @@
 # SameBoy API Reference
 
-This wiki serves as the API documentation of SameBoy's core. It is currently a work in progress, and reflects the API for the upcoming SameBoy 1.0 release. Since version 1.0 has not been released yet, the API has not been finalized yet.
+This wiki serves as the API documentation of SameBoy's core. It is currently a work in progress, and reflects the API for SameBoy 1.0.
 
 ## General Usage
 
