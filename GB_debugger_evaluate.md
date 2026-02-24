@@ -6,7 +6,7 @@ In `debugger.h`
 
 ## Description
 
-Evaluates the expression `string` in the context of an emulator instance. Returns `true` if the expression was evaluated successfully.
+Evaluates the expression `string` in the context of an emulator instance. Returns `false` if the expression was evaluated successfully.
 
 If `result` is not `NULL`, it will be populated with the 16-bit result of the evaluated expression upon success.
 
